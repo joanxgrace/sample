@@ -1,0 +1,6 @@
+// Copilot Prompt:
+// "Create a Postman collection for testing the User API.
+// Include GET /users, GET /users/:id, POST /users with JSON body.
+// Include tests verifying 200 status codes, schema validation,
+// and negative case for invalid user ID."
+{}
